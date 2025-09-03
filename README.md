@@ -33,11 +33,3 @@ Bu proje, **veri analizi ve istatistik** kavramlarını uygulamalı olarak göst
 - Seaborn  
 - Matplotlib  
 
----
-
-## 📸 Örnek Görseller
-
-### Pairplot
-```python
-sns.pairplot(tips)
-plt.show()
